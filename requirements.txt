@@ -9,3 +9,4 @@ pwdlib[argon2]
 pyjwt
 langchain
 langchain-groq
+greenlet=3.5.6
