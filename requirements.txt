@@ -1,0 +1,11 @@
+fastapi[standard]>=0.135        # 0.135+ has built-in Server-Sent Events (fastapi.sse)
+pydantic-settings
+email-validator
+sqlalchemy>=2.0
+alembic
+asyncpg                         # PostgreSQL driver (DATABASE_URL=postgresql+asyncpg://...)
+aiosqlite                       # SQLite driver   (DATABASE_URL=sqlite+aiosqlite:///./app.db)
+pwdlib[argon2]
+pyjwt
+langchain
+langchain-groq
