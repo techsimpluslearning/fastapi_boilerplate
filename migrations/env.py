@@ -8,7 +8,6 @@ from core.config import get_settings
 from alembic import context
 from db.db import Base
 from models.user import UserDB
-from models.qna import QnADB
 
 
 
